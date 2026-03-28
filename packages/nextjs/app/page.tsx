@@ -22,6 +22,7 @@ const Home: NextPage = () => {
             <span className="block text-4xl font-bold">Scaffold-ETH 2</span>
             <span className="block text-xl font-bold">(Speedrun Ethereum Challenge: Token Vendor extension)</span>
           </h1>
+
           <div className="flex justify-center items-center space-x-2 flex-col">
             <p className="my-2 font-medium">Connected Address:</p>
             <Address
@@ -39,14 +40,16 @@ const Home: NextPage = () => {
                 <span className="block text-2xl mb-2">Speedrun Ethereum</span>
                 <span className="block text-4xl font-bold">Challenge: 🏵 Token Vendor 🤖</span>
               </h1>
+
               <div className="flex flex-col items-center justify-center">
                 <Image
                   src="/hero.png"
-                  width="727"
-                  height="231"
+                  width={727}
+                  height={231}
                   alt="challenge banner"
                   className="rounded-xl border-4 border-primary"
                 />
+
                 <div className="max-w-3xl">
                   <p className="text-center text-lg mt-8">
                     🤖 Smart contracts are kind of like &quot;always on&quot; vending machines that anyone can access.
@@ -54,6 +57,7 @@ const Home: NextPage = () => {
                     machine that will buy and sell the currency. We&apos;ll learn about the &quot;approve&quot; pattern
                     for ERC20s and how contract to contract interactions work.
                   </p>
+
                   <p className="text-center text-lg">
                     🌟 The final deliverable is an app that lets users purchase your ERC20 token, transfer it, and sell
                     it back to the vendor. Deploy your contracts on your public chain of choice and then deploy your app
@@ -75,17 +79,18 @@ const Home: NextPage = () => {
               <BugAntIcon className="h-8 w-8 fill-secondary" />
               <p>
                 Tinker with your smart contract using the{" "}
-                <Link href="/debug" passHref className="link">
+                <Link href="/debug" className="link">
                   Debug Contracts
                 </Link>{" "}
                 tab.
               </p>
             </div>
+
             <div className="flex flex-col bg-base-100 px-10 py-10 text-center items-center max-w-xs rounded-3xl">
               <MagnifyingGlassIcon className="h-8 w-8 fill-secondary" />
               <p>
                 Explore your local transactions with the{" "}
-                <Link href="/blockexplorer" passHref className="link">
+                <Link href="/blockexplorer" className="link">
                   Block Explorer
                 </Link>{" "}
                 tab.
